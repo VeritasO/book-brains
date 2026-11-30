@@ -10,6 +10,10 @@
 - **frankenstein** — `frankenstein-brain.html` · `frankenstein.book.brain`
 - **dracula** — `dracula-brain.html` · `dracula.book.brain`
 - **voynich** — `voynich-brain.html` · `voynich.book.brain`
+- **bible** — `bible-brain.html` · `bible.book.brain`
+- **quran** — `quran-brain.html` · `quran.book.brain`
+- **bhagavad-gita** — `bhagavad-gita-brain.html` · `bhagavad-gita.book.brain`
+- **tao-te-ching** — `tao-te-ching-brain.html` · `tao-te-ching.book.brain`
 
 ## 👪 The family
 
