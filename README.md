@@ -9,6 +9,7 @@
 - **dirk-gently** — `dirk-gently-brain.html` · `dirk-gently.book.brain`
 - **frankenstein** — `frankenstein-brain.html` · `frankenstein.book.brain`
 - **dracula** — `dracula-brain.html` · `dracula.book.brain`
+- **voynich** — `voynich-brain.html` · `voynich.book.brain`
 
 ## 👪 The family
 
