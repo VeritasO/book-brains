@@ -8,6 +8,7 @@
 - **seven-sins** — `seven-sins-brain.html` · `seven-sins.book.brain`
 - **dirk-gently** — `dirk-gently-brain.html` · `dirk-gently.book.brain`
 - **frankenstein** — `frankenstein-brain.html` · `frankenstein.book.brain`
+- **dracula** — `dracula-brain.html` · `dracula.book.brain`
 
 ## 👪 The family
 
