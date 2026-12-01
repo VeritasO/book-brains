@@ -14,6 +14,7 @@
 - **quran** — `quran-brain.html` · `quran.book.brain`
 - **bhagavad-gita** — `bhagavad-gita-brain.html` · `bhagavad-gita.book.brain`
 - **tao-te-ching** — `tao-te-ching-brain.html` · `tao-te-ching.book.brain`
+- **beowulf** — `beowulf-brain.html` · `beowulf.book.brain`
 
 ## 👪 The family
 
